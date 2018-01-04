@@ -18,7 +18,8 @@ inventoryID, texture = GetInventorySlotInfo("AmmoSlot")
 message(inventoryID)
 message(texture)
 ```
-## 40-64: Slots in Player Bank
+## 40-68: Slots and Bags in Player Bank
+Note: Only the bags itself, not the contents of the bag
 
 One can use the function `BankButtonIDToInvSlotID`. However all it does seem to do is calculating 39+i
 ```
