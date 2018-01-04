@@ -1,5 +1,20 @@
 Vanilla WoW Dev Notes
 
+# Bag IDs
+
+## -4 Tokens Bag
+Whatever that is
+
+## -2 Keyring
+## -1 Bank Content
+Note: only accessible while bank is open
+
+## 0 Backpack
+## 1-4 Bags on Character
+## 5-10 Bags in Bank
+Note: only accessible while bank is open
+
+
 # Inventory IDs
 
 The items can be accessed by
